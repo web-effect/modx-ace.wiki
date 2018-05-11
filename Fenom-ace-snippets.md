@@ -1,4 +1,4 @@
-`
+```
 #fenom tags
 name fenom
 tabTrigger <$
@@ -55,4 +55,4 @@ name fenom_insert2
 trigger \$ins\s(\S+)
 	<\$insert '${M1}'$>${1}
 extends
-`
+```
