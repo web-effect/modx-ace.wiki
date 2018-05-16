@@ -107,7 +107,7 @@ tabTrigger *pg
 	[[*pagetitle]]
 	
 	
-	
+	Комментарии
 	$res 9 pagetitle	<$'9'|resource:'pagetitle'$>
 	$tv image	<$''|resource:'tv.image'$>
 	
